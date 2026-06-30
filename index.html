@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="/your-path-to-uicons/css/uicons-[your-style].css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="container">
+      <form id="form">
+        <h1>
+          Currency Converter <i class="fi fi-ss-money-transfer-coin-arrow"></i>
+        </h1>
+        <div id="input-amount">
+          <p>Enter Amount</p>
+          <input type="number" name="amount" value="1" min="1" required />
+        </div>
+        <div id="conversion">
+          <div class="flag" id="from">
+            <p>From</p>
+            <div>
+              <img src="https://flagsapi.com/IN/flat/64.png" />
+              <select class="country-dropdown" name="from-dropdown"></select>
+            </div>
+          </div>
+          <i class="fa-solid fa-arrow-right-arrow-left icon"></i>
+          <div class="flag" id="to">
+            <p>To</p>
+            <div>
+              <img src="https://flagsapi.com/IN/flat/64.png" />
+              <select class="country-dropdown" name="to-dropdown"></select>
+            </div>
+          </div>
+        </div>
+        <p id="converted-amount">1 INR ≈ 1 INR</p>
+        <button type="submit">Get Excahnge Rate</button>
+      </form>
+    </div>
+    <script src="logic.js"></script>
+  </body>
+</html>
