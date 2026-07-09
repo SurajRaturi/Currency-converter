@@ -7,6 +7,8 @@ It allows users to convert currencies based on real-time exchange rates from the
 
 The application supports a wide range of countries and dynamically displays relevant country information.
 
+**Deployed Link** - https://currency-converter-jlh5.onrender.com
+
 ## ✨ Features
 
 - Clean and interactive user interface

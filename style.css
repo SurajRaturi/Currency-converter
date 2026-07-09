@@ -99,4 +99,5 @@ button[type="submit"]:hover {
 #converted-amount {
   font-size: 17px;
   font-weight: bold;
+  word-wrap: break-word;
 }
